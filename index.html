@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jazz & Soul — an independent music event website concept.">
+  <title>Jazz &amp; Soul — Concept Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+  <!-- HERO SECTION / Figma -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <header class="header container">
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Menu</button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <div class="nav-group nav-left">
+          <a href="#home">Home</a>
+          <a href="#albums">Albums</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#tickets">Tickets</a>
+          <a href="#about">About</a>
+        </div>
+        <a class="logo" href="#home" aria-label="Jazz and Soul home">Jazz&amp;Soul</a>
+        <div class="nav-group nav-right">
+          <a href="#faq">FAQ</a>
+          <a href="#contacts">Contacts</a>
+          <a class="button button-header" href="#tickets">Book a Ticket</a>
+        </div>
+      </nav> <a class="logo mobile-logo" href="#home">Jazz&amp;Soul</a>
+
+<a class="button mobile-book" href="#tickets">
+  Book a Ticket
+</a>
+    </header>
+
+    <div class="hero-content container">
+      <div class="hero-headline">
+        <h1 id="hero-title" class="hero-title"><span>Where the night</span> <span>has a soul</span></h1>
+        <p class="hero-description">
+          A PLACE FOR<br>
+          SOULFUL MUSIC,<br>
+          CRAFTED<br>
+          COCKTAILS, AND<br>
+          NIGHTS WORTH<br>
+          REMEMBERING
+        </p>
+      </div>
+      <div class="hero-actions">
+        <!-- The timer is updated once per second by JavaScript. -->
+        <div class="countdown" aria-label="Countdown to the event">
+          <div class="countdown-item"><span class="countdown-number" id="days">3</span><span class="countdown-label">Days</span></div>
+          <span class="countdown-separator" aria-hidden="true">:</span>
+          <div class="countdown-item"><span class="countdown-number" id="hours">06</span><span class="countdown-label">Hours</span></div>
+          <span class="countdown-separator" aria-hidden="true">:</span>
+          <div class="countdown-item"><span class="countdown-number" id="minutes">38</span><span class="countdown-label">Minutes</span></div>
+          <span class="countdown-separator" aria-hidden="true">:</span>
+          <div class="countdown-item"><span class="countdown-number" id="seconds">51</span><span class="countdown-label">Seconds</span></div>
+        </div>
+        <a class="button button-hero" href="#tickets">Book a Ticket</a>
+        <p class="status" id="status" role="status" hidden></p>
+      </div>
+    </div>
+    <p class="concept-note">
+      Concept project. Fictional event.
+      Artist participation is not confirmed.
+      Tickets are not for sale.
+    </p>
+  </section>
+  <!-- ABOUT THE EVENT SECTION / Figma -->
+  <section class="about-section container" id="about">
+    <h2 class="section-title">About the Event</h2>
+
+    <div class="about-content">
+
+      <div class="accordion">
+        <details class="accordion-item" open>
+          <summary>About the Event</summary>
+          <p lang="ru">Главное музыкальное событие этого года. На одной сцене соберутся топовые поп-исполнители, чтобы подарить вам незабываемый вечер.</p>
+        </details>
+
+        <details class="accordion-item">
+          <summary>Program and Schedule</summary>
+          <p lang="ru">Насыщенная концертная программа, живые выступления и музыкальные шоу. Ознакомьтесь с расписанием, чтобы не пропустить любимых исполнителей.</p>
+</details>
+        <details class="accordion-item">
+          <summary>Artists and DJs</summary>
+          <p lang="ru">Популярные артисты и диджеи объединят разные музыкальные жанры на одной сцене. Откройте для себя уникальное звучание и атмосферу живой музыки.</p>
+        </details>
+
+        <details class="accordion-item">
+          <summary>Conditions</summary>
+          <p lang="ru">Для посещения мероприятия необходимо приобрести билет. Информация о категориях билетов и условиях посещения представлена в соответствующих разделах сайта.</p>
+        </details>
+
+        <details class="accordion-item">
+          <summary>Participation</summary>
+          <p lang="ru">Станьте частью музыкального события. Выберите подходящую категорию билета и приготовьтесь провести незабываемый вечер вместе с любимыми артистами.</p>
+        </details>
+      </div>
+
+      <img class="event-image"
+           src="assets/about-event.jpg"
+           alt="Times Square"
+           loading="lazy">
+
+    </div>
+  </section> <!-- ARTISTS AND ALBUMS SECTION -->
+<section class="albums-section container" id="albums">
+  <h2 class="section-title">Artists and Albums</h2>
+
+  <div class="album-cards">
+
+    <article class="album-card">
+      <img class="album-artwork"
+           src="assets/album-rihanna.png.png"
+           alt="Rihanna"
+           loading="lazy">
+      <div class="album-content">
+        <h3>Good Girl Gone Bad</h3>
+        <p lang="ru">Энергия поп-музыки, выразительный вокал и запоминающиеся ритмы. Музыкальный мир Рианны объединяет смелые образы, эмоциональность и свободу самовыражения.</p>
+      </div>
+    </article>
+
+    <article class="album-card">
+      <img class="album-artwork"
+          src="assets/album-ariana.png.png"
+           alt="Ariana Grande"
+           loading="lazy">
+      <div class="album-content">
+        <h3>Dangerous Woman</h3>
+        <p lang="ru">Сочетание современного поп-звучания и R&B. Выразительный вокал Арианы Гранде создаёт атмосферу, наполненную эмоциями, энергией и индивидуальностью.</p>
+      </div>
+    </article>
+
+    <article class="album-card">
+      <img class="album-artwork"
+           src="assets/album-eminem.png.png"
+           alt="Eminem"
+           loading="lazy">
+      <div class="album-content">
+        <h3>Stans</h3>
+        <p lang="ru">Мир хип-хопа, мощных ритмов и выразительных текстов. Музыкальный стиль Эминема сочетает эмоциональную глубину, динамику и мастерство исполнения.</p>
+      </div>
+    </article>
+
+  </div>
+</section><!-- EVENT BANNER -->
+<div class="event-banner" aria-hidden="true">
+
+  <div class="banner-title">
+    EVENT SCHEDULE EVENT SCHEDULE
+  </div>
+
+  <div class="banner-ribbon ribbon-01">
+    <span>Авторская программа</span>
+    <span>Живая музыка</span>
+    <span>Уютная атмосфера</span>
+    <span>Яркие шоу и представления</span>
+    <span>Топовые диджеи и ведущие</span>
+    <span>Конкурсы и награждения</span>
+  </div>
+
+  <div class="banner-ribbon ribbon-02">
+    <span>Авторская программа</span>
+    <span>Живая музыка</span>
+    <span>Уютная атмосфера</span>
+    <span>Яркие шоу и представления</span>
+    <span>Топовые диджеи и ведущие</span>
+    <span>Конкурсы и награждения</span>
+  </div>
+
+</div>
+<!-- EVENT SCHEDULE SECTION -->
+<section class="schedule-section container" id="schedule">
+  <h2 class="section-title">Event Schedule</h2>
+
+  <div class="artist-cards">
+
+    <article class="artist-card">
+      <img src="assets/artist-ariana.jpg"
+           alt="Ariana Grande"
+           loading="lazy">
+      <time class="artist-time">21:00</time>
+      <h3 class="artist-name">Ariana Grande</h3>
+    </article>
+
+    <article class="artist-card">
+      <img src="assets/artist-rihanna.jpg"
+           alt="Rihanna"
+           loading="lazy">
+      <time class="artist-time">21:30</time>
+      <h3 class="artist-name">Rihanna</h3>
+    </article>
+
+    <article class="artist-card">
+      <img src="assets/artist-eminem.jpg"
+           alt="Eminem"
+           loading="lazy">
+      <time class="artist-time">22:00</time>
+      <h3 class="artist-name">Eminem</h3>
+    </article>
+
+  </div>
+</section><!-- TICKETS SECTION -->
+<section class="tickets-section container" id="tickets">
+  <h2 class="section-title">Tickets</h2>
+
+  <div class="ticket-cards">
+
+    <article class="ticket-card">
+      <div class="ticket-content">
+        <h3 class="ticket-title">Basic</h3>
+        <p class="ticket-description" lang="ru">
+          Проходка в общий зал<br>Стоячие места
+        </p>
+        <div class="ticket-actions">
+          <div class="ticket-price">1 000 ₽</div>
+          <button class="button ticket-button"
+                  type="button" data-ticket="Basic">
+            Book a Ticket
+          </button>
+        </div>
+      </div>
+      <div class="ticket-stub" aria-hidden="true">
+        <div class="ticket-barcode"></div>
+      </div>
+    </article>
+
+    <article class="ticket-card">
+      <div class="ticket-content">
+        <h3 class="ticket-title">Premium</h3>
+        <p class="ticket-description" lang="ru">
+          Проходка в общий зал<br>Стоячие места
+        </p>
+        <div class="ticket-actions">
+          <div class="ticket-price">9 000 ₽</div>
+          <button class="button ticket-button"
+                  type="button" data-ticket="Premium">
+            Book a Ticket
+          </button>
+        </div>
+      </div>
+      <div class="ticket-stub" aria-hidden="true">
+        <div class="ticket-barcode"></div>
+      </div>
+    </article>
+
+    <article class="ticket-card ticket-card--vip">
+      <div class="ticket-content">
+        <h3 class="ticket-title">VIP</h3>
+        <p class="ticket-description" lang="ru">
+          Проходка в общий зал<br>Стоячие места
+        </p>
+        <div class="ticket-actions">
+          <div class="ticket-price">17 000 ₽</div>
+          <button class="button ticket-button"
+                  type="button" data-ticket="VIP">
+            Book a Ticket
+          </button>
+        </div>
+      </div>
+      <div class="ticket-stub" aria-hidden="true">
+        <div class="ticket-barcode"></div>
+      </div>
+    </article>
+
+    <article class="ticket-card">
+      <div class="ticket-content">
+        <h3 class="ticket-title">VIP +</h3>
+        <p class="ticket-description" lang="ru">
+          Проходка в общий зал<br>Стоячие места
+        </p>
+        <div class="ticket-actions">
+          <div class="ticket-price">34 000 ₽</div>
+          <button class="button ticket-button"
+                  type="button" data-ticket="VIP+">
+            Book a Ticket
+          </button>
+        </div>
+      </div>
+      <div class="ticket-stub" aria-hidden="true">
+        <div class="ticket-barcode"></div>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="ticket-note" lang="ru">
+    Учебный проект. Реальное бронирование недоступно.
+  </p>
+</section><!-- FAQ SECTION -->
+<section class="faq-section container" id="faq">
+  <h2 class="section-title">FAQ</h2>
+
+  <div class="about-content faq-content">
+
+    <img class="event-image"
+         src="assets/about-event.jpg"
+         alt="Times Square"
+         loading="lazy">
+
+    <div class="accordion">
+
+      <details class="accordion-item" open>
+        <summary>Ticket Refund</summary>
+        <p lang="ru">
+          Если концерт отменили, деньги возвращают полностью.
+          Если мероприятие перенесли, билет остается действительным на новую дату.
+        </p>
+      </details>
+
+      <details class="accordion-item">
+        <summary>Is a Passport Required?</summary>
+        <p lang="ru">
+          При входе может потребоваться документ, удостоверяющий личность.
+          Уточните требования к документам у организатора мероприятия.
+        </p>
+      </details>
+
+      <details class="accordion-item">
+        <summary>Need to Print the Ticket?</summary>
+        <p lang="ru">
+          Распечатывать билет не обязательно, если организатор принимает
+          электронные билеты на экране смартфона.
+        </p>
+      </details>
+
+      <details class="accordion-item">
+        <summary>If the Event Has Been Rescheduled?</summary>
+        <p lang="ru">
+          Информация о новой дате проведения будет сообщена участникам.
+          Условия использования и возврата билетов уточняются у организатора.
+        </p>
+      </details>
+
+      <details class="accordion-item">
+        <summary>Buying Second-Hand</summary>
+        <p lang="ru">
+          Подлинность билетов, приобретённых у третьих лиц, не гарантируется.
+          Уточняйте условия переоформления билета у организатора.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT US SECTION -->
+<section class="contacts-section container" id="contacts">
+  <h2 class="section-title">Contact Us</h2>
+
+  <div class="contact-content">
+
+    <div class="contact-details">
+      <h3>Contact</h3>
+      <p>hello@example.com</p>
+      <p>Phone to be announced</p>
+    </div>
+
+    <div class="contact-cta">
+      <h3>Artists coming to town? Let's make it epic.</h3>
+      <a class="button" href="#tickets">Book a Ticket</a>
+    </div>
+
+    <div class="location-details">
+      <div class="location-item">
+        <h3>New York</h3>
+        <p>Venue to be announced</p>
+      </div>
+
+      <div class="location-item">
+        <h3>Box Office</h3>
+        <p>Location to be announced</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer container">
+
+  <div class="footer-bar">
+    <p lang="ru">© 2026 Jazz &amp; Soul. Учебный проект.</p>
+
+    <a href="#faq" lang="ru">Условия посещения</a>
+
+    <a href="#home" class="footer-top">
+      Back to Top ↑
+    </a>
+  </div>
+
+  <p class="footer-headline">
+    Let's make it unforgettable
+  </p>
+
+</footer>
+
+<!-- TICKET MODAL -->
+
+<dialog class="ticket-dialog" id="ticket-dialog"
+  aria-labelledby="ticket-dialog-title">
+
+  <form method="dialog" class="ticket-dialog-content">
+
+    <button class="dialog-close" type="submit"
+      aria-label="Close">
+      &times;
+    </button>
+
+    <h2 id="ticket-dialog-title">
+      Selected Ticket
+    </h2>
+
+    <h3 id="dialog-ticket-name"></h3>
+
+    <p id="dialog-ticket-price"></p>
+
+    <p class="dialog-note">
+      Demo only. No actual booking or payment.
+    </p>
+
+    <button class="button" type="submit">
+      Close
+    </button>
+
+  </form>
+
+</dialog></body>
+</html>
