@@ -1,36 +1,35 @@
-// Replace null with a confirmed ISO date, for example "2027-06-01T19:00:00+09:00".
-// Until then, the countdown is a local DEMO, not a real event date.
-const EVENT_DATE = null;
-const demoDuration = (((3 * 24 + 6) * 60 + 38) * 60 + 51) * 1000;
-const endTime = (() => {
-  if (EVENT_DATE !== null) {
-    const confirmed = Date.parse(EVENT_DATE);
-    if (Number.isFinite(confirmed)) return confirmed;
-  }
-  const key = 'jazz-soul-demo-countdown-v1';
-  try {
-    let saved = Number(localStorage.getItem(key));
-    if (!Number.isFinite(saved) || saved <= 0) {
-      saved = Date.now() + demoDuration;
-      localStorage.setItem(key, String(saved));
-    }
-    return saved;
-  } catch {
-    return Date.now() + demoDuration;
-  }
-})();
+// DEMO COUNTDOWN TIMER
+
+const demoDuration =
+  (((3 * 24 + 6) * 60 + 38) * 60 + 51) * 1000;
+
+let endTime = Date.now() + demoDuration;
 
 function updateCountdown() {
-  const total = Math.max(0, Math.ceil((endTime - Date.now()) / 1000));
+  if (Date.now() >= endTime) {
+    endTime = Date.now() + demoDuration;
+  }
+
+  const total = Math.ceil((endTime - Date.now()) / 1000);
+
   const days = Math.floor(total / 86400);
   const hours = Math.floor((total % 86400) / 3600);
   const minutes = Math.floor((total % 3600) / 60);
   const seconds = total % 60;
-  document.getElementById('days').textContent = String(days);
-  document.getElementById('hours').textContent = String(hours).padStart(2, '0');
-  document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
-  document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+
+  document.getElementById("days").textContent =
+    String(days);
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
 }
+
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
